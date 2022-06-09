@@ -1,4 +1,4 @@
-Pasos para instalar el repositorio
+# Pasos para instalar el repositorio
 
 1. --
 2. --
